@@ -1,2 +1,3 @@
 Entree 1 : Initialisation du projet
 Entrée 2 : Mise en place de la structure
+Entrée 3 : Implementation des fonctionnalités

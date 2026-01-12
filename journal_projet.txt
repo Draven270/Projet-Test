@@ -1,0 +1,2 @@
+Entree 1 : Initialisation du projet
+Entrée 3 : Implementation des fonctionnalités

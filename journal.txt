@@ -1,1 +1,2 @@
 Entree 1 : Initialisation du projet
+Entrée 2 : Mise en place de la structure
